@@ -1,9 +1,9 @@
 {
   "name": "minecraft-bot",
   "version": "2.0.0",
-  "main": "bot.js",
+  "main": ".js",
   "scripts": {
-    "start": "node bot.js",
+    "start": "node botfarm.js",
     "farm": "node botfarm.js"
   },
   "engines": {

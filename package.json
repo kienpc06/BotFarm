@@ -1,0 +1,15 @@
+{
+  "name": "minecraft-bot",
+  "version": "2.0.0",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "farm": "node botfarm.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "mineflayer": "^4.39.1"
+  }
+}
